@@ -1,0 +1,15 @@
+# 角色 → 音色映射
+default: my_voice.voice.pt
+
+roles:
+  # 示例映射——把角色名对应到 .voice.pt 文件
+  # 小明: voices/xiaoming.voice.pt
+  # 小红: voices/xiaohong.voice.pt
+  # 旁白: voices/narrator.voice.pt
+
+settings:
+  pause_within_role: 0.5    # 同角色连续台词停顿(秒)
+  pause_role_switch: 1.0    # 角色切换停顿
+  pause_scene: 2.0          # 场景切换停顿
+  pause_paragraph: 1.2      # 段落分隔停顿
+  output_sr: 24000
